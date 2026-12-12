@@ -1,0 +1,144 @@
+SHA-256 (UTF-8, LF newlines)
+a2b1e0b79f8a44f97ee734b06988e7737dacd4db6d828f59ae23596b7269bc62 TwoSwaps.lean
+7ec8605a105b9bb5dc822f33e6fd907d30116befd4b78b45cc98ca113a6fa2a3 TwoSwaps/Certificates.lean
+9d20e4372e3b4e3de117e224cfe2a04ebb2386c58a8524810ed5d4a5f8fe446d TwoSwaps/Exhaust.lean
+f597487e17b012fc200d3569465562a33108e37e625cd0aac398401b847f146a TwoSwaps/Family.lean
+bba161dcc5e7bf160d00f39567d0536f3f3844f6dcee3377362a651885b03b10 TwoSwaps/Kernel.lean
+01bb104b2fe7bf986b129ca46945c2be16c61c3900c727ec9c3399c59a9f71d0 TwoSwaps/Original.lean
+e4009d385c28083ab0a23612416c511ad92977a3a9f62bce25889778178b70e9 TwoSwaps/Problem.lean
+541f8561b9b242cf65778196e1c831abd41cfc6032954e80cfdb030d6e87debf TwoSwaps/Results.lean
+f8013a8be07b8639ba74cced405ad07125845c40f11ca12d4bc02bdfb7e20a16 TwoSwaps/Witness.lean
+01224825f75b5a04c53836a6ee62e785fa7ee69cef312dbbc68a84ffedd5b882 Audit.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a lean-toolchain
+3a77da08c01ddd3ea4abae6088f3dca357f3e067c60d1d332bb451514ba2e2d0 lakefile.toml
+95bd7ba1f8aef4424f7bf8328eb1ac8e30837ab94ede40236472f6cc0f7a61ec lake-manifest.json
+148d990cb8ba496a075de85d836cb6a6d40a18543635ddf1f90cc5d95daa76d9 verify.py
+Source screen passed. 103 named declarations scheduled for audit.
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[exit 0]
+$ lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+[exit 0]
+$ lake build
+✔ [2/20] Built TwoSwaps.Kernel (1.5s)
+✔ [4/20] Built TwoSwaps.Problem (1.3s)
+✔ [6/20] Built TwoSwaps.Witness (1.5s)
+✔ [8/20] Built TwoSwaps.Exhaust (1.5s)
+✔ [10/20] Built TwoSwaps.Original (1.4s)
+✔ [12/20] Built TwoSwaps.Family (1.9s)
+✔ [14/20] Built TwoSwaps.Certificates (73s)
+✔ [16/20] Built TwoSwaps.Results (3.8s)
+✔ [18/20] Built TwoSwaps (1.7s)
+Build completed successfully (20 jobs).
+[exit 0]
+$ lake env lean Audit.lean
+'TwoSwaps.sums' does not depend on any axioms
+'TwoSwaps.SSD' does not depend on any axioms
+'TwoSwaps.Diff' does not depend on any axioms
+'TwoSwaps.mem_sums' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.sum_le' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.ssd_cons' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.spectrum' depends on axioms: [propext]
+'TwoSwaps.centered' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.diffs' depends on axioms: [propext]
+'TwoSwaps.bit_diff' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.checkSSD' depends on axioms: [propext]
+'TwoSwaps.checkSSD_iff' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.obstructions' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.T' does not depend on any axioms
+'TwoSwaps.r' does not depend on any axioms
+'TwoSwaps.T_step' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.r_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.p' does not depend on any axioms
+'TwoSwaps.r_pos' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.p_lt' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.u' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.u_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.seed' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.bound' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.NonStep' does not depend on any axioms
+'TwoSwaps.core' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.extension' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.Move' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.AtMost' does not depend on any axioms
+'TwoSwaps.Feasible' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.Minimum' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.Question' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.Witness' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.witnessTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.witnessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.Witness.feasible' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.Witness.below' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.metadata13' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.first13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.second13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.negativeAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.low' does not depend on any axioms
+'TwoSwaps.covers' depends on axioms: [propext]
+'TwoSwaps.Entry' does not depend on any axioms
+'TwoSwaps.exceptions' depends on axioms: [propext]
+'TwoSwaps.row' depends on axioms: [propext]
+'TwoSwaps.scan' depends on axioms: [propext]
+'TwoSwaps.certify' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.bit_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.scanned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.entries13' does not depend on any axioms
+'TwoSwaps.certificate13' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.entries14' does not depend on any axioms
+'TwoSwaps.certificate14' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.entries15' does not depend on any axioms
+'TwoSwaps.certificate15' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.entries16' does not depend on any axioms
+'TwoSwaps.certificate16' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.Profile' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.profile_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.profile13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.profile14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.profile15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.profile16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.no_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.least_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.TwoReplacements' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.OriginalFeasible' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.OriginalMinimum' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.seed_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.erase_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.restored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.sums_perm' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.zero_sum' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.single_sum' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.fresh' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.original_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.original_minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.original_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.shifted' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.ShiftWorks' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.shift_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.subset_sum' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.leftOffsets' does not depend on any axioms
+'TwoSwaps.rightOffsets' does not depend on any axioms
+'TwoSwaps.offsetData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.reflected' does not depend on any axioms
+'TwoSwaps.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.add_back' depends on axioms: [propext, Quot.sound]
+'TwoSwaps.permanent_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.shift_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.shift_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.shift_nonsteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.original_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSwaps.different13' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+Observed axiom union: Classical.choice, Quot.sound, propext
+$ lake env leanchecker --fresh -v TwoSwaps
+replaying TwoSwaps with --fresh
+[exit 0]
+PASS: Lean build, declaration audit and fresh kernel replay.
