@@ -1,0 +1,5 @@
+name = "TwoSwaps"
+version = "1.0.0"
+defaultTargets = ["TwoSwaps"]
+[[lean_lib]]
+name = "TwoSwaps"
