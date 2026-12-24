@@ -1,5 +1,7 @@
 # Priority review · 12 December 2026
 
+**Literature update · 24 December 2026.** [Henry Chan Jung](https://doi.org/10.5281/zenodo.25101201) reported both dimension-13 replacements and the minimum height 2567 in an earlier registration. [Shen, v3, Theorem 6.7](https://arxiv.org/pdf/2612.17291v3#page=16) attributes this minimum to Jung. Here the dimension-13 calculation verifies that result. The archive also checks every deletion pair in dimensions 14–16. The word “first” refers to the least dimension.
+
 This is a search report, separate from the [mathematical proofs](CLAIMS.md). After the Lean proofs were completed, the claims were compared individually against articles, preprints, sequence data, citations, public implementations and formal proof projects. Dates are publication or repository dates as indicated, in UTC when times are supplied.
 
 **Assessment.** No prior public resolution of §5(1), matching list of exceptions, or theorem covering all the conditions of the new results was identified in the sources examined. The techniques have clear antecedents. No claim of worldwide priority, originality of the general proof method, or first formalization follows from this search.

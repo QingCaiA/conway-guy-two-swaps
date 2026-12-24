@@ -1,5 +1,7 @@
 # Two replacements in Conway–Guy sets
 
+**Literature update · 24 December 2026.** [Henry Chan Jung](https://doi.org/10.5281/zenodo.25101201) reported both dimension-13 replacements and the minimum height 2567 in an earlier registration. [Shen, v3, Theorem 6.7](https://arxiv.org/pdf/2612.17291v3#page=16) attributes this minimum to Jung. Here the dimension-13 calculation verifies that result. The archive also checks every deletion pair in dimensions 14–16. The word “first” refers to the least dimension.
+
 **The answer to Le Shen's question in [§5(1) of arXiv:2612.17291v1](https://arxiv.org/pdf/2612.17291v1#page=8) is no.** The first failure in the proposed range is dimension 13. Its minimum is **2567** versus the proposed **2810**.
 
 [中文说明](README.zh-CN.md) · [Statement audit](CLAIMS.md) · [Priority review](PRIORITY.md) · [Clean check log](verification.txt)
